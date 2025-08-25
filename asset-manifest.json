@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/vod-app/static/css/main.0319aaf8.css",
+    "main.js": "/vod-app/static/js/main.d54b53a4.js",
+    "static/js/453.e7196ef2.chunk.js": "/vod-app/static/js/453.e7196ef2.chunk.js",
+    "index.html": "/vod-app/index.html",
+    "main.0319aaf8.css.map": "/vod-app/static/css/main.0319aaf8.css.map",
+    "main.d54b53a4.js.map": "/vod-app/static/js/main.d54b53a4.js.map",
+    "453.e7196ef2.chunk.js.map": "/vod-app/static/js/453.e7196ef2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0319aaf8.css",
+    "static/js/main.d54b53a4.js"
+  ]
+}
